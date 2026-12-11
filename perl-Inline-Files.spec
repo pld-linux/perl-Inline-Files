@@ -22,13 +22,13 @@ Summary(sv.UTF-8):	Inline::Files Perlmodul
 Summary(uk.UTF-8):	Модуль для Perl Inline::Files
 Summary(zh_CN.UTF-8):	Inline::Files Perl 模块
 Name:		perl-Inline-Files
-Version:	0.68
-Release:	2
+Version:	0.71
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	f20f920979fdfd1799410a75104ffa3e
+# Source0-md5:	9f036d4c4fa1bebb7d3bd401892c31f7
 URL:		http://search.cpan.org/dist/Inline-Files/
 BuildRequires:	perl-Filter
 BuildRequires:	perl-devel >= 1:5.8.0
